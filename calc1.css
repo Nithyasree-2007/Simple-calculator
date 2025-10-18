@@ -1,0 +1,73 @@
+body{
+    background-image: url(1687385073_en-idei-club-p-plain-background-dizain-pinterest-4.jpg);
+    background-size: cover;
+    margin-top: 30px;
+}
+table{
+    background-color:wheat ;
+    border: 5px solid  ;   
+    padding:5px;
+    width:110px;
+    height: 350px;
+    margin-top: 0cm;
+    border-radius:20px;
+
+}
+.button{
+    display: flex;
+    background-color:rgb(126, 196, 126);
+    border: 2px solid black;
+    color: black;
+    height:50px;
+    width: 70px;
+    font-size:x-large;
+    border-radius: 22px;
+    align-items: center;
+}
+.button1{
+    background-color: red;
+    color: white;
+    height:50px;
+    width:70px;
+    font-size:x-large;
+    border-radius: 20px;
+}
+h1 { 
+    font-size: 220%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: burlywood;
+    text-align: center;
+    color: black;
+    margin-top: 50px;
+    border:transparent;
+    border: 2px solid ;
+    width: 50%;
+    margin: 50px auto; 
+    border-radius: 10px; 
+}
+.button2{
+    background-color:lightcoral;
+    border: 2px solid black;
+    color: black;
+    height:50px;
+    width: 70px;
+    font-size:x-large;
+    border-radius: 22px;
+    text-align: center;
+}
+.button:hover{
+    background-color: rgb(16, 197, 16) ;
+    transition: ;
+
+}
+.button1:hover{
+    background-color:black ;
+}
+.button2:hover{
+     background-color: salmon;
+}
+
+
+    
+
+    
